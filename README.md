@@ -25,6 +25,8 @@ Keratin genes across ~120 mammals: dataset, domains, phylogeny, synteny, and a h
 
 ## Semester '26: heptad alignment of the coiled-coils
 
+**Final poster and report:** [Poster (A0, PDF)](semester26/SemPoster.pdf) · [Project report (PDF)](semester26/Keratin_project_report.pdf)
+
 Whole-sequence MSAs are dominated by variable heads and tails. Here only the rod is used, aligned by **heptad register** (`a`–`g`) so core `a`/`d` positions meet core positions. Data: CoCoNat register calls for 4494 sequences (64 keratins, ~121 mammals). Method: heptad-level Needleman–Wunsch (BLOSUM62 over 7 slots, centre-star merge).
 
 ![KRT2 heptad alignment](images/krt2_heptad_needleman_wunsch.png)
