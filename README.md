@@ -4,6 +4,14 @@ Keratin genes across ~120 mammals: dataset, domains, phylogeny, synteny, and a h
 
 **Author:** Tanishq Milani
 
+## Semester '26: final poster and report
+
+**[Poster (A0, PDF)](semester26/SemPoster.pdf)** · **[Project report (PDF)](semester26/Keratin_project_report.pdf)**
+
+[![Semester '26 poster](images/semester26_poster_preview.png)](semester26/SemPoster.pdf)
+
+---
+
 | | Project | Page |
 |---|---|---|
 | 1 | [Summer '26](#summer-26-dataset-domains-trees-synteny): dataset, head/tail analysis, coiled-coil prediction, MSAs, trees, synteny | [index.html](https://kazu-ds.github.io/keratin-project/) |
@@ -24,8 +32,6 @@ Keratin genes across ~120 mammals: dataset, domains, phylogeny, synteny, and a h
 ---
 
 ## Semester '26: heptad alignment of the coiled-coils
-
-**Final poster and report:** [Poster (A0, PDF)](semester26/SemPoster.pdf) · [Project report (PDF)](semester26/Keratin_project_report.pdf)
 
 Whole-sequence MSAs are dominated by variable heads and tails. Here only the rod is used, aligned by **heptad register** (`a`–`g`) so core `a`/`d` positions meet core positions. Data: CoCoNat register calls for 4494 sequences (64 keratins, ~121 mammals). Method: heptad-level Needleman–Wunsch (BLOSUM62 over 7 slots, centre-star merge).
 
